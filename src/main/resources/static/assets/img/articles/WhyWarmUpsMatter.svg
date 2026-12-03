@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a2a1d"/><stop offset="1" stop-color="#1a0f0a"/></linearGradient>
+<pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#ffffff" fill-opacity="0.06"/></pattern></defs>
+<rect width="800" height="450" fill="url(#g)"/><rect width="800" height="450" fill="url(#p)"/>
+<circle cx="660" cy="120" r="190" fill="#c4f04d" fill-opacity="0.07"/>
+<g transform="translate(580 150)" fill="none" stroke="#c4f04d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M60 0 C 90 40 120 60 110 92 C 100 124 20 124 10 92 C 2 66 30 50 34 26 C 46 44 52 52 60 56 C 66 40 66 20 60 0 Z"/></g>
+<rect x="64" y="120" width="92" height="40" rx="20" fill="#c4f04d"/>
+<text x="82" y="147" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#111317">NEWS</text>
+<text x="64" y="250" font-family="Oswald, Teko, Arial Narrow, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Why Warm-Ups</text><text x="64" y="314" font-family="Oswald, Teko, Arial Narrow, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Matter</text>
+<rect x="64" y="350" width="80" height="6" rx="3" fill="#c4f04d"/>
+</svg>

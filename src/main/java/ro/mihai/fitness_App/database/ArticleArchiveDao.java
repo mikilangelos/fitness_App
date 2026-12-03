@@ -24,6 +24,10 @@ public class ArticleArchiveDao {
         return jdbcTemplate.query("select * from articleArchive where title='" + title + "'", new ArticleArchiveRowMapper());
     }
 
+    public List<ArticleArchive> findAllByTitleAndUserId(String title, int user_id) {
+        return jdbcTemplate.query("select * from articleArchive where title = ? AND user_id = ?", new ArticleArchiveRowMapper(), title, user_id);
+    }
+
     public List<ArticleArchive> findAllByUserIdAndCategoryId(Integer user_id, Integer category_id) {
         return jdbcTemplate.query("select * from articleArchive where category_id = " + category_id + " AND user_id = " + user_id, new ArticleArchiveRowMapper());
     }

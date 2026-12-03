@@ -114,7 +114,7 @@ public class ArticleController {
                                     @RequestParam("email") String email,
                                     @RequestParam("code") String pass,
                                     RedirectAttributes redirectAttributes) {
-        List<ArticleArchive> articleArchives = articleArchiveDao.findAllByTitle(title);
+        List<ArticleArchive> articleArchives = articleArchiveDao.findAllByTitleAndUserId(title, user_id);
 
         //daca articolul se afla deja in arhiva acesta nu se salveaza a doua oara
         if (articleArchives.size() >= 1) {
@@ -144,7 +144,7 @@ public class ArticleController {
                                      @RequestParam("email") String email,
                                      @RequestParam("code") String pass,
                                      RedirectAttributes redirectAttributes) {
-        List<ArticleArchive> articleArchives = articleArchiveDao.findAllByTitle(title);
+        List<ArticleArchive> articleArchives = articleArchiveDao.findAllByTitleAndUserId(title, user_id);
 
         //daca articolul se afla deja in arhiva acesta nu se salveaza a doua oara
         if (articleArchives.size() >= 1) {
